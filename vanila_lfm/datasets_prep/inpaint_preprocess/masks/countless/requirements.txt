@@ -1,0 +1,9 @@
+# Upstream source: https://github.com/VinAIResearch/LFM/blob/main/datasets_prep/inpaint_preprocess/masks/countless/requirements.txt
+# Kept locally so users do not need a separate download.
+Pillow>=6.2.0
+numpy>=1.16
+scipy
+tqdm
+memory_profiler
+six
+pytest
